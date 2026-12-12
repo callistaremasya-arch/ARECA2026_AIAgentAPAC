@@ -5,7 +5,7 @@
 ### Pricing, Reinsurance Structuring and Integrated Stochastic Modeling<br>of Vendor-Correlated AI-Agent Liability in Asia-Pacific
 
 **ARECA 2026 Case Competition (sponsored by Peak Re) · Round 1**<br>
-Team **Trio Zuma** · Universitas Indonesia
+**Trio Zuma** Team · Universitas Indonesia
 
 [![Interactive simulator](https://img.shields.io/badge/▶_Interactive_Simulator-Open_live_demo-2ea44f?style=for-the-badge&logo=netlify&logoColor=white)](https://glowing-naiad-4cd1ad.netlify.app)
 
@@ -101,7 +101,7 @@ The vendor channel is a compound sum over vendors, events and hit clients. A com
 > Each notebook is saved with its outputs, so every result can be read on GitHub without running anything. Click a stage below for the full summary.
 
 <details>
-<summary><b>Stage 3 · Exposure model</b> — building the 10,000-policy portfolio</summary>
+<summary><b>Stage 3 · Exposure model</b>  (building the 10,000-policy portfolio)</summary>
 
 <br>
 
@@ -127,7 +127,7 @@ The vendor channel is a compound sum over vendors, events and hit clients. A com
 </details>
 
 <details>
-<summary><b>Stage 4 · Frequency model</b> — breaches at a single insured</summary>
+<summary><b>Stage 4 · Frequency model</b>  (breaches at a single insured)</summary>
 
 <br>
 
@@ -153,7 +153,7 @@ The factor (1 − s_v) = 0.85 removes the vendor-driven claims already in histor
 </details>
 
 <details>
-<summary><b>Stage 5 · Severity model</b> — how much each claim costs, by country</summary>
+<summary><b>Stage 5 · Severity model</b>  (how much each claim costs, by country)</summary>
 
 <br>
 
@@ -182,7 +182,7 @@ The factor (1 − s_v) = 0.85 removes the vendor-driven claims already in histor
 </details>
 
 <details>
-<summary><b>Stage 6 · Vendor accumulation</b> — one compromise, many claims</summary>
+<summary><b>Stage 6 · Vendor accumulation</b>  (one compromise, many claims)</summary>
 
 <br>
 
@@ -206,7 +206,7 @@ The factor (1 − s_v) = 0.85 removes the vendor-driven claims already in histor
 </details>
 
 <details>
-<summary><b>Stage 7 · Validation, sensitivity and R replication</b> — can we trust it?</summary>
+<summary><b>Stage 7 · Validation, sensitivity and R replication</b>  (can we trust it?)</summary>
 
 <br>
 
@@ -224,7 +224,7 @@ The factor (1 − s_v) = 0.85 removes the vendor-driven claims already in histor
 </details>
 
 <details>
-<summary><b>Stage 7b · Register v03 re-run</b> — final calibration</summary>
+<summary><b>Stage 7b · Register v03 re-run</b>  (final calibration)</summary>
 
 <br>
 
@@ -246,7 +246,7 @@ All 24 automated tests pass, and the R replication matches again (1-in-200: R US
 </details>
 
 <details>
-<summary><b>Stage 8 · Pricing</b> — what each policy should cost</summary>
+<summary><b>Stage 8 · Pricing</b>  (what each policy should cost)</summary>
 
 <br>
 
@@ -267,7 +267,7 @@ Portfolio capital = 1-in-200 − EL = **USD 12.9m**, allocated to 20 rating cell
 </details>
 
 <details>
-<summary><b>Stage 9 · Reserving</b> — holding enough for slow claims</summary>
+<summary><b>Stage 9 · Reserving</b>  (holding enough for slow claims)</summary>
 
 <br>
 
@@ -288,7 +288,7 @@ Portfolio capital = 1-in-200 − EL = **USD 12.9m**, allocated to 20 rating cell
 </details>
 
 <details>
-<summary><b>Stage 10 · Reinsurance and capital</b> — which structure creates value?</summary>
+<summary><b>Stage 10 · Reinsurance and capital</b>  (which structure creates value?)</summary>
 
 <br>
 
@@ -307,7 +307,7 @@ One event = **one compromise of one AI-agent vendor**.
 </details>
 
 <details>
-<summary><b>Stage 11 · Underwriting and portfolio management</b> — cutting the tail at source</summary>
+<summary><b>Stage 11 · Underwriting and portfolio management</b>  (cutting the tail at source)</summary>
 
 <br>
 
@@ -392,12 +392,12 @@ One event = **one compromise of one AI-agent vendor**.
 
 ---
 
-## 👥 Team Trio Zuma
+## 🐸🐸🐸 Trio Zuma Team
 
 | Member | |
 |---|---|
 | **Salsabila Siahaan** | Universitas Indonesia |
-| **Callista Remasya Hendy** | Universitas Indonesia · [@callistaremasya-arch](https://github.com/callistaremasya-arch) |
+| **Callista Remasya Hendy** | Universitas Indonesia |
 | **Dominique Samantha Suniadji** | Universitas Indonesia |
 
 <div align="center">
