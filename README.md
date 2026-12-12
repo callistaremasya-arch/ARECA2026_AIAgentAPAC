@@ -1,11 +1,11 @@
 <div align="center">
 
-# 🔺 PRISM
+# 🔺 P.R.I.S.M.
 
 ### Pricing, Reinsurance Structuring and Integrated Stochastic Modeling<br>of Vendor-Correlated AI-Agent Liability in Asia-Pacific
 
 **ARECA 2026 Case Competition (sponsored by Peak Re) · Round 1**<br>
-Team **Trio Zuma** · Universitas Sebelas Maret
+Team **Trio Zuma** · Universitas Indonesia
 
 [![Interactive simulator](https://img.shields.io/badge/▶_Interactive_Simulator-Open_live_demo-2ea44f?style=for-the-badge&logo=netlify&logoColor=white)](https://glowing-naiad-4cd1ad.netlify.app)
 
