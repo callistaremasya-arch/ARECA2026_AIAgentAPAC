@@ -8,13 +8,19 @@
 **Trio Zuma** Team · Universitas Indonesia
 
 [![Interactive simulator](https://img.shields.io/badge/▶_Interactive_Simulator-Open_live_demo-2ea44f?style=for-the-badge&logo=netlify&logoColor=white)](https://glowing-naiad-4cd1ad.netlify.app)
+[![Technical appendix](https://img.shields.io/badge/📘_Technical_Appendix-Formulas%2C_parameters%2C_validation-0969da?style=for-the-badge)](TECHNICAL_APPENDIX.md)
 
-![Python](https://img.shields.io/badge/Python-Monte_Carlo_engine-3776AB?logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-independent_replication-276DC3?logo=r&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-live_workbooks-217346?logo=microsoftexcel&logoColor=white)
-![Colab](https://img.shields.io/badge/Google_Colab-13_notebooks-F9AB00?logo=googlecolab&logoColor=white)
-![Simulation](https://img.shields.io/badge/simulated_years-100%2C000-blueviolet)
-![Validation](https://img.shields.io/badge/R_replication-12%2F12_checks-success)
+[![Python](https://img.shields.io/badge/Python-Monte_Carlo_engine-3776AB?logo=python&logoColor=white)](TECHNICAL_APPENDIX.md#a-model-structure-and-formulas)
+[![R](https://img.shields.io/badge/R-independent_replication-276DC3?logo=r&logoColor=white)](TECHNICAL_APPENDIX.md#j-independent-replication-in-r)
+[![Excel](https://img.shields.io/badge/Excel-cross--check_workbooks-217346?logo=microsoftexcel&logoColor=white)](TECHNICAL_APPENDIX.md#h-pricing-reserving-reinsurance-and-underwriting-detail)
+[![Colab](https://img.shields.io/badge/Google_Colab-13_notebooks-F9AB00?logo=googlecolab&logoColor=white)](#notebooks)
+<br>
+[![Simulation](https://img.shields.io/badge/simulated_years-100%2C000-blueviolet)](TECHNICAL_APPENDIX.md#f-results-by-scenario)
+[![Validation](https://img.shields.io/badge/validation-32_benchmarks-success)](TECHNICAL_APPENDIX.md#i-validation-convergence-and-sensitivity)
+[![Assumptions](https://img.shields.io/badge/assumptions-186_documented-orange)](TECHNICAL_APPENDIX.md#k-assumption-governance-and-limitations)
+[![Sources](https://img.shields.io/badge/sources-55_cited-lightgrey)](TECHNICAL_APPENDIX.md#l-full-source-list)
+
+<sub>Every badge is clickable: tool badges open the matching section of the technical appendix, the Colab badge jumps to the notebooks.</sub>
 
 </div>
 
@@ -57,7 +63,8 @@ We model an illustrative portfolio of **10,000 SME and mid-market cyber policies
 |---|---|
 | 🖥️ **Interactive simulator** (runs in any browser, no installation) | **https://glowing-naiad-4cd1ad.netlify.app** |
 | 📄 **Round 1 report** | [`ARECA2026_PRISM_report.pdf`](ARECA2026_PRISM_report.pdf) |
-| 📓 **Notebooks** | 13 Colab notebooks, Stage 3 to Stage 14b (table below) |
+| 📘 **Technical appendix** (formulas, all parameters, results by scenario, country and vendor, validation, sources) | [`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md) |
+| 📓 **Notebooks** | 13 Colab notebooks, Stage 3 to Stage 14b ([table below](#notebooks)) |
 
 ---
 
@@ -76,9 +83,13 @@ flowchart LR
     E --> I["✅ Underwriting"]
 ```
 
+Full formulas: [Technical appendix, section A](TECHNICAL_APPENDIX.md#a-model-structure-and-formulas).
+
 The vendor channel is a compound sum over vendors, events and hit clients. A common shock **G ~ Gamma(k = 2)** creates attack waves, each vendor is compromised at **1% a year** (1.5× for vendors with broad data scopes), and a compromise exposes a random share **H ~ Beta(0.5, 3.5)** of that vendor's clients (mean 12.5%).
 
 ---
+
+<a name="notebooks"></a>
 
 ## 📓 Stage-by-stage notebooks
 
@@ -101,7 +112,7 @@ The vendor channel is a compound sum over vendors, events and hit clients. A com
 > Each notebook is saved with its outputs, so every result can be read on GitHub without running anything. Click a stage below for the full summary.
 
 <details>
-<summary><b>Stage 3 · Exposure model</b>  (building the 10,000-policy portfolio)</summary>
+<summary><b>Stage 3 · Exposure model</b> — building the 10,000-policy portfolio</summary>
 
 <br>
 
@@ -127,7 +138,7 @@ The vendor channel is a compound sum over vendors, events and hit clients. A com
 </details>
 
 <details>
-<summary><b>Stage 4 · Frequency model</b>  (breaches at a single insured)</summary>
+<summary><b>Stage 4 · Frequency model</b> — breaches at a single insured</summary>
 
 <br>
 
@@ -153,7 +164,7 @@ The factor (1 − s_v) = 0.85 removes the vendor-driven claims already in histor
 </details>
 
 <details>
-<summary><b>Stage 5 · Severity model</b>  (how much each claim costs, by country)</summary>
+<summary><b>Stage 5 · Severity model</b> — how much each claim costs, by country</summary>
 
 <br>
 
@@ -182,7 +193,7 @@ The factor (1 − s_v) = 0.85 removes the vendor-driven claims already in histor
 </details>
 
 <details>
-<summary><b>Stage 6 · Vendor accumulation</b>  (one compromise, many claims)</summary>
+<summary><b>Stage 6 · Vendor accumulation</b> — one compromise, many claims</summary>
 
 <br>
 
@@ -206,7 +217,7 @@ The factor (1 − s_v) = 0.85 removes the vendor-driven claims already in histor
 </details>
 
 <details>
-<summary><b>Stage 7 · Validation, sensitivity and R replication</b>  (can we trust it?)</summary>
+<summary><b>Stage 7 · Validation, sensitivity and R replication</b> — can we trust it?</summary>
 
 <br>
 
@@ -224,7 +235,7 @@ The factor (1 − s_v) = 0.85 removes the vendor-driven claims already in histor
 </details>
 
 <details>
-<summary><b>Stage 7b · Register v03 re-run</b>  (final calibration)</summary>
+<summary><b>Stage 7b · Register v03 re-run</b> — final calibration</summary>
 
 <br>
 
@@ -246,7 +257,7 @@ All 24 automated tests pass, and the R replication matches again (1-in-200: R US
 </details>
 
 <details>
-<summary><b>Stage 8 · Pricing</b>  (what each policy should cost)</summary>
+<summary><b>Stage 8 · Pricing</b> — what each policy should cost</summary>
 
 <br>
 
@@ -267,7 +278,7 @@ Portfolio capital = 1-in-200 − EL = **USD 12.9m**, allocated to 20 rating cell
 </details>
 
 <details>
-<summary><b>Stage 9 · Reserving</b>  (holding enough for slow claims)</summary>
+<summary><b>Stage 9 · Reserving</b> — holding enough for slow claims</summary>
 
 <br>
 
@@ -288,7 +299,7 @@ Portfolio capital = 1-in-200 − EL = **USD 12.9m**, allocated to 20 rating cell
 </details>
 
 <details>
-<summary><b>Stage 10 · Reinsurance and capital</b>  (which structure creates value?)</summary>
+<summary><b>Stage 10 · Reinsurance and capital</b> — which structure creates value?</summary>
 
 <br>
 
@@ -307,7 +318,7 @@ One event = **one compromise of one AI-agent vendor**.
 </details>
 
 <details>
-<summary><b>Stage 11 · Underwriting and portfolio management</b>  (cutting the tail at source)</summary>
+<summary><b>Stage 11 · Underwriting and portfolio management</b> — cutting the tail at source</summary>
 
 <br>
 
@@ -372,13 +383,15 @@ One event = **one compromise of one AI-agent vendor**.
 | `REGIME_ON` | Higher fine probabilities in India and Indonesia |
 | `BASE_WALT` | Country mix weighted by premium instead of policy count |
 
+Results for every scenario: [Technical appendix, section F](TECHNICAL_APPENDIX.md#f-results-by-scenario). Country and vendor breakdowns: [section G](TECHNICAL_APPENDIX.md#g-results-by-country-and-by-vendor).
+
 ---
 
 ## 🔁 Reproducibility
 
 - **Seed 2026**, 100,000 simulated years; every number in the code is read from the assumption register (no hard-coded values).
-- **186 documented assumptions**, each labelled as data or judgment, with low / base / high values.
-- **Automated tests** at every stage, plus an **independent replication in R**.
+- **186 documented assumptions**, each labelled as data or judgment, with low / base / high values ([parameter tables](TECHNICAL_APPENDIX.md#d-frequency-severity-vendor-and-decision-parameters), [governance](TECHNICAL_APPENDIX.md#k-assumption-governance-and-limitations), [55 sources](TECHNICAL_APPENDIX.md#l-full-source-list)).
+- **Automated tests** at every stage, plus an **independent replication in R** ([validation](TECHNICAL_APPENDIX.md#i-validation-convergence-and-sensitivity), [R replication](TECHNICAL_APPENDIX.md#j-independent-replication-in-r)).
 - The notebooks run in Google Colab with the project folder `ARECA2026_AIAgentAPAC` (model code and assumption register) in Google Drive.
 
 ## ⚠️ Limitations
@@ -390,15 +403,17 @@ One event = **one compromise of one AI-agent vendor**.
 5. Underwriting actions are modelled mechanically; behavioural effects are not.
 6. The browser simulator is a simplified version; report figures come from the main model only.
 
+Full list: [Technical appendix, section K](TECHNICAL_APPENDIX.md#k-assumption-governance-and-limitations).
+
 ---
 
 ## 🐸🐸🐸 Trio Zuma Team
 
-| Member | University | Email |
-|---|---|---|
+| Member | University|
+|---|---|
 | **Salsabila Siahaan** | Universitas Indonesia | salsabilasiahaan.productive07@gmail.com
 | **Callista Remasya Hendy** | Universitas Indonesia | callistaremasya@gmail.com
-| **Dominique Samantha Suniadji** | Universitas Indonesia | dominique.samantha@ui.ac.id
+| **Dominique Samantha Suniadji** | Universitas Indonesia | domonique.samantha@ui.ac.id
 
 <div align="center">
 
