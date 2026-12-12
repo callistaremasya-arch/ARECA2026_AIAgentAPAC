@@ -394,11 +394,11 @@ One event = **one compromise of one AI-agent vendor**.
 
 ## 🐸🐸🐸 Trio Zuma Team
 
-| Member | |
-|---|---|
-| **Salsabila Siahaan** | Universitas Indonesia |
-| **Callista Remasya Hendy** | Universitas Indonesia |
-| **Dominique Samantha Suniadji** | Universitas Indonesia |
+| Member | University | Email |
+|---|---|---|
+| **Salsabila Siahaan** | Universitas Indonesia | salsabilasiahaan.productive07@gmail.com
+| **Callista Remasya Hendy** | Universitas Indonesia | callistaremasya@gmail.com
+| **Dominique Samantha Suniadji** | Universitas Indonesia | dominique.samantha@ui.ac.id
 
 <div align="center">
 
