@@ -413,7 +413,7 @@ Full list: [Technical appendix, section K](TECHNICAL_APPENDIX.md#k-assumption-go
 |---|---|---|
 | **Salsabila Siahaan** | Universitas Indonesia | salsabilasiahaan.productive07@gmail.com |
 | **Callista Remasya Hendy** | Universitas Indonesia | callistaremasya@gmail.com |
-| **Dominique Samantha Suniadji** | Universitas Indonesia | domonique.samantha@ui.ac.id |
+| **Dominique Samantha Suniadji** | Universitas Indonesia | dominique.samantha@ui.ac.id |
 
 <div align="center">
 
