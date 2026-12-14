@@ -8,7 +8,7 @@
 **Trio Zuma** Team · Universitas Indonesia
 
 [![Interactive simulator](https://img.shields.io/badge/▶_Interactive_Simulator-Open_live_demo-2ea44f?style=for-the-badge&logo=netlify&logoColor=white)](https://glowing-naiad-4cd1ad.netlify.app)
-[![Technical appendix](https://img.shields.io/badge/📘_Technical_Appendix-Formulas%2C_parameters%2C_validation-0969da?style=for-the-badge)](https://drive.google.com/file/d/1K_UR2Hl0PFheonWTF46A9Jt4msrv4c0D/view?usp=sharing)
+[![Technical appendix](https://img.shields.io/badge/📘_Technical_Appendix-Formulas%2C_parameters%2C_validation-0969da?style=for-the-badge)](TECHNICAL_APPENDIX.md)
 
 [![Python](https://img.shields.io/badge/Python-Monte_Carlo_engine-3776AB?logo=python&logoColor=white)](TECHNICAL_APPENDIX.md#a-model-structure-and-formulas)
 [![R](https://img.shields.io/badge/R-independent_replication-276DC3?logo=r&logoColor=white)](TECHNICAL_APPENDIX.md#j-independent-replication-in-r)
@@ -62,7 +62,7 @@ We model an illustrative portfolio of **10,000 SME and mid-market cyber policies
 | | |
 |---|---|
 | 🖥️ **Interactive simulator** (runs in any browser, no installation) | **https://glowing-naiad-4cd1ad.netlify.app** |
-| 📄 **Round 1 report** | [`ARECA2026_PRISM_report.pdf`](ARECA2026_PRISM_report.pdf) |
+| 📄 **Round 1 report** | [`ARECA2026_PRISM_report.pdf`](https://drive.google.com/file/d/1K_UR2Hl0PFheonWTF46A9Jt4msrv4c0D/view?usp=sharing) |
 | 📘 **Technical appendix** (formulas, all parameters, results by scenario, country and vendor, validation, sources) | [`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md) |
 | 📓 **Notebooks** | 13 Colab notebooks, Stage 3 to Stage 14b ([table below](#notebooks)) |
 
